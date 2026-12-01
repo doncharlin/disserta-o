@@ -1,0 +1,5 @@
+# Panorama e seleção
+
+Seção 03 do repositório de pesquisa.
+
+Arquivos ainda não incorporados. A publicação depende da conferência dos materiais e dos direitos de redistribuição.
